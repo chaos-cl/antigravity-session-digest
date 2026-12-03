@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "digest": {
+      "command": "bash",
+      "args": ["${PLUGIN_ROOT}/bin/run-server.sh"],
+      "env": {
+        "SESSION_DIGEST_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

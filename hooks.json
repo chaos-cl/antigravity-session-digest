@@ -1,0 +1,11 @@
+{
+  "session-digest-auto-index": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "./bin/hook-stop.sh",
+        "timeout": 10
+      }
+    ]
+  }
+}

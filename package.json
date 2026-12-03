@@ -1,0 +1,38 @@
+{
+  "name": "session-digest",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "description": "Automatic project & conversation summarizer with interactive visual dashboard for Antigravity.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/chaos-cl/antigravity-session-digest.git"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build:ui": "vite build",
+    "build:server": "node scripts/build-node.mjs",
+    "build": "npm run typecheck && npm run build:ui && npm run build:server",
+    "deploy": "npm run build && node scripts/deploy.mjs",
+    "test": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^1.0.1",
+    "@modelcontextprotocol/sdk": "^1.24.3",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "esbuild": "^0.25.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "vite-plugin-singlefile": "^2.3.4"
+  }
+}

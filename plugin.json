@@ -1,0 +1,18 @@
+{
+  "name": "session-digest",
+  "displayName": "Session Digest",
+  "version": "2.0.0",
+  "description": "自动汇总每个项目的会话摘要、分阶段时间线、需求与完成情况、交付产物与版本迭代轨迹，并提供可视化导航面板。",
+  "author": {
+    "name": "chaos-cl",
+    "url": "https://github.com/chaos-cl"
+  },
+  "homepage": "https://github.com/chaos-cl/antigravity-session-digest",
+  "repository": "https://github.com/chaos-cl/antigravity-session-digest",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "打开 Session Digest 会话导航面板",
+    "总结我最近各个项目的会话进展、交付产物和版本迭代",
+    "为当前会话生成结构化摘要并保存版本号"
+  ]
+}
